@@ -326,8 +326,12 @@ if choice == "yes":
     narrator("You and the witch start to dual cultivate your magic.", 4)
     narrator("You become the strongest sorcerer in the land.", 4)
     scene("THE END")
+<<<<<<< HEAD
     raise SystemExit
     
+=======
+
+>>>>>>> 58a226e6d8102aaa33fe1a200a547f743f378e36
 player("I am not interested in your offer.", 4)
 player("I am here to defeat you and prove my ability as a witch hunter.", 4)
 
@@ -368,4 +372,8 @@ narrator("Wait, but how do i cast it?", 4)
 narrator("The fireball is heading straight for you!", 4)
 player("Ah!! Help me!!", 4)
 
+<<<<<<< HEAD
 scene("TO BE CONTINUED")
+=======
+scene("TO BE CONTINUED")
+>>>>>>> 58a226e6d8102aaa33fe1a200a547f743f378e36
